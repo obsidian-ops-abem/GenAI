@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Post by @lwssfxhj on X.md",
+                "file": "Clippings/kenta-polyglotcv Kenta Katsumata's Curriculum Vitae.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Post by @lwssfxhj on X"
+              "title": "kenta-polyglotcv Kenta Katsumata's Curriculum Vitae"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clippings/Post by @lwssfxhj on X.md",
+                "file": "Clippings/kenta-polyglotcv Kenta Katsumata's Curriculum Vitae.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -198,8 +198,10 @@
   },
   "active": "57b62f7551877b5f",
   "lastOpenFiles": [
-    "Clippings/Amazon Aurora PostgreSQLのデータベースブランチング機能を利用してPRごとの検証環境を作成する - 電通総研 テックブログ.md",
+    "Clippings/Post by @poly_soft on X.md",
+    "Clippings/kenta-polyglotcv Kenta Katsumata's Curriculum Vitae.md",
     "Clippings/Post by @lwssfxhj on X.md",
+    "Clippings/Amazon Aurora PostgreSQLのデータベースブランチング機能を利用してPRごとの検証環境を作成する - 電通総研 テックブログ.md",
     "Clippings/Loops and Graphs how to stop babysitting agents and only approve the last step (full course).md",
     "Clippings/How to Build Your Own LLM The 5-Step Pipeline Behind GPT & Claude.md",
     "Clippings/Opus 5.5 Is 2x the Price on Paper. In a Long Agent Loop It's 1.26x (Full Guide).md",
@@ -228,8 +230,6 @@
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/06_Boris実践Tips Claude Code使い始めからSDK並列まで.md.tmp.45228.8c1bab1046f2",
     "02_wiki/summaries/01_AI/03_エージェント運用・ガバナンス/01_エージェントファクトリの作り方 ビルダーズガイド.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/04_マルチエージェントとモデル運用/04_Claudeはorchestrator専念 hook強制の分業.md",
-    "02_wiki/summaries/01_AI/02_Claude Code実践/04_マルチエージェントとモデル運用/01_知識グラフメモリをOpus5で安く運用する.md",
-    "02_wiki/summaries/01_AI/02_Claude Code実践/04_マルチエージェントとモデル運用/03_CLINEに全部賭けろ コーディングエージェント時代のプログラマ.md",
     "01_raw-sources/123_Boris実践Tips Claude Code使い始めからSDK並列まで（出典）.md.tmp.45228.f5c729427a7b",
     "01_raw-sources/122_Claude Managed Agents進化 トークンから本番エージェントへ（出典）.md.tmp.45228.b1a7e2b9fa0f",
     "01_raw-sources/121_Grokbot PMをエージェント同僚化するワークフロー（出典）.md.tmp.45228.ad685f2e7933",
