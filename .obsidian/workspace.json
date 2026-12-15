@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Orca使ってないやつおるか？.md",
+                "file": "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Orca使ってないやつおるか？"
+              "title": "Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clippings/Orca使ってないやつおるか？.md",
+                "file": "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -198,8 +198,9 @@
   },
   "active": "57b62f7551877b5f",
   "lastOpenFiles": [
-    "Clippings/Post by @lwssfxhj on X.md",
     "Clippings/Orca使ってないやつおるか？.md",
+    "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
+    "Clippings/Post by @lwssfxhj on X.md",
     "Clippings/The Complete Guide to pstack Pt. 1.md",
     "Clippings/Post by @poly_soft on X.md",
     "Clippings/MuseやClaude, Codex, Gemini からのGUI画面操作に Cua Driver を勧める理由.md",
@@ -229,7 +230,6 @@
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/sedF03EvV",
     "02_wiki/summaries/01_AI/01_エージェント設計論/03_Graph実装/sedj2hbfR",
     "log.md.tmp.45228.5f784e514066",
-    "02_wiki/summaries/01_AI/03_エージェント運用・ガバナンス/02_24時間自走する自律型AIエージェントの設計図.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/06_Boris実践Tips Claude Code使い始めからSDK並列まで.md.tmp.45228.8c1bab1046f2",
     "01_raw-sources/123_Boris実践Tips Claude Code使い始めからSDK並列まで（出典）.md.tmp.45228.f5c729427a7b",
     "01_raw-sources/122_Claude Managed Agents進化 トークンから本番エージェントへ（出典）.md.tmp.45228.b1a7e2b9fa0f",
