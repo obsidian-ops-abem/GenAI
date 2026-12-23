@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Post by @szw666888 on X.md",
+                "file": "Clippings/Orca Botsをざっくり紹介.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Post by @szw666888 on X"
+              "title": "Orca Botsをざっくり紹介"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clippings/Post by @szw666888 on X.md",
+                "file": "Clippings/Orca Botsをざっくり紹介.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -196,10 +196,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c1dd0e146ea6cbd6",
+  "active": "57b62f7551877b5f",
   "lastOpenFiles": [
-    "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
     "Clippings/Post by @szw666888 on X.md",
+    "Clippings/Orca Botsをざっくり紹介.md",
+    "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
     "Clippings/Orca使ってないやつおるか？.md",
     "Clippings/Post by @lwssfxhj on X.md",
     "Clippings/The Complete Guide to pstack Pt. 1.md",
@@ -225,7 +226,6 @@
     "02_wiki/summaries/01_AI/01_エージェント設計論/02_Loop実践/03_ループ仕様 論文 コーディングエージェントの実行レイヤ.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/01_PKMと第二の脳/06_20ドルSecond Brain Claudeでアシスタント置換.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/06_intent-cliでHerdr開発 止まらないオーケストレーション.md",
-    "02_wiki/summaries/01_AI/02_Claude Code実践/03_MCPとスキルとアーキテクチャ/06_Context Engineering Claude Codeの文脈設計.md",
     "sedR1cQZ4",
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/sedF03EvV",
     "02_wiki/summaries/01_AI/01_エージェント設計論/03_Graph実装/sedj2hbfR",
