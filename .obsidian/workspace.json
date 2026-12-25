@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/70 of our most helpful tips and prompts of 2026.md",
+                "file": "Clippings/The Complete Guide to pstack Pt. 1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "70 of our most helpful tips and prompts of 2026"
+              "title": "The Complete Guide to pstack Pt. 1"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clippings/70 of our most helpful tips and prompts of 2026.md",
+                "file": "Clippings/The Complete Guide to pstack Pt. 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,15 +201,17 @@
   },
   "active": "57b62f7551877b5f",
   "lastOpenFiles": [
-    "Clippings/Orca Botsをざっくり紹介.md",
+    "CLAUDE.md",
+    "Clippings/Post by @lwssfxhj on X.md",
+    "Clippings/MuseやClaude, Codex, Gemini からのGUI画面操作に Cua Driver を勧める理由.md",
+    "Clippings/Jev Engineering How to Actually Build Your First AI Agent Brain (from scratch).md",
     "Clippings/70 of our most helpful tips and prompts of 2026.md",
+    "Clippings/Orca Botsをざっくり紹介.md",
     "Clippings/Post by @szw666888 on X.md",
     "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
     "Clippings/Orca使ってないやつおるか？.md",
-    "Clippings/Post by @lwssfxhj on X.md",
     "Clippings/The Complete Guide to pstack Pt. 1.md",
     "Clippings/Post by @poly_soft on X.md",
-    "Clippings/MuseやClaude, Codex, Gemini からのGUI画面操作に Cua Driver を勧める理由.md",
     "desktop.ini",
     "Clippings/How to Build Your Own LLM The 5-Step Pipeline Behind GPT & Claude.md",
     "Clippings/Loops and Graphs how to stop babysitting agents and only approve the last step (full course).md",
@@ -227,8 +229,6 @@
     "index.md",
     "02_wiki/summaries/01_AI/03_エージェント運用・ガバナンス/11_Grokbot PMをエージェント同僚化するワークフロー.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/04_マルチエージェントとモデル運用/06_Claude Codeのmodelの仕様 セッション別固定とs決定.md",
-    "02_wiki/summaries/01_AI/01_エージェント設計論/02_Loop実践/03_ループ仕様 論文 コーディングエージェントの実行レイヤ.md",
-    "02_wiki/summaries/01_AI/02_Claude Code実践/01_PKMと第二の脳/06_20ドルSecond Brain Claudeでアシスタント置換.md",
     "sedR1cQZ4",
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/sedF03EvV",
     "02_wiki/summaries/01_AI/01_エージェント設計論/03_Graph実装/sedj2hbfR",
