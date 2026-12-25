@@ -2,7 +2,6 @@ filters:
   and:
     - file.ext == "md"
     - '!file.inFolder("Clippings/_archive")'
-
 properties:
   doc_id:
     displayName: 図番
@@ -30,14 +29,13 @@ properties:
     displayName: 作成日
   updated:
     displayName: 更新日
-
 views:
   - type: table
     name: 全図番マスタ
     filters:
       and:
-        - '!doc_id.isEmpty()'
-        - 'doc_type != "raw-source"'
+        - "!doc_id.isEmpty()"
+        - doc_type != "raw-source"
     order:
       - doc_id
       - file.name
@@ -53,14 +51,13 @@ views:
     sort:
       - property: doc_id
         direction: ASC
-
   - type: table
     name: 機能別一覧
     filters:
       and:
-        - '!doc_id.isEmpty()'
-        - 'doc_type != "raw-source"'
-        - 'doc_type != "moc"'
+        - "!doc_id.isEmpty()"
+        - doc_type != "raw-source"
+        - doc_type != "moc"
     groupBy:
       property: domain
       direction: ASC
@@ -75,13 +72,12 @@ views:
     sort:
       - property: doc_id
         direction: ASC
-
   - type: table
     name: Web Clipper 未整理Inbox・未要約キュー
     filters:
       or:
-        - 'status == "clip-inbox"'
-        - 'status == "raw-pending"'
+        - status == "clip-inbox"
+        - status == "raw-pending"
         - and:
             - file.inFolder("Clippings")
             - '!file.inFolder("Clippings/_archive")'
@@ -97,16 +93,15 @@ views:
     sort:
       - property: created
         direction: DESC
-
   - type: table
     name: 最近更新・プロジェクト
     filters:
       or:
-        - 'domain == "PRJ"'
-        - 'doc_type == "project"'
-        - 'doc_type == "supplement"'
-        - 'status == "draft"'
-        - 'unread == true'
+        - domain == "PRJ"
+        - doc_type == "project"
+        - doc_type == "supplement"
+        - status == "draft"
+        - unread == true
     order:
       - doc_id
       - domain
