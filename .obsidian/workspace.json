@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/Orca Botsをざっくり紹介.md",
+                "file": "Clippings/70 of our most helpful tips and prompts of 2026.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Orca Botsをざっくり紹介"
+              "title": "70 of our most helpful tips and prompts of 2026"
             }
           }
         ]
@@ -96,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clippings/Orca Botsをざっくり紹介.md",
+                "file": "Clippings/70 of our most helpful tips and prompts of 2026.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -198,8 +201,9 @@
   },
   "active": "57b62f7551877b5f",
   "lastOpenFiles": [
-    "Clippings/Post by @szw666888 on X.md",
     "Clippings/Orca Botsをざっくり紹介.md",
+    "Clippings/70 of our most helpful tips and prompts of 2026.md",
+    "Clippings/Post by @szw666888 on X.md",
     "Clippings/Issue から PR まで任せている Claude Code のスキルを棚卸ししてみた.md",
     "Clippings/Orca使ってないやつおるか？.md",
     "Clippings/Post by @lwssfxhj on X.md",
@@ -225,7 +229,6 @@
     "02_wiki/summaries/01_AI/02_Claude Code実践/04_マルチエージェントとモデル運用/06_Claude Codeのmodelの仕様 セッション別固定とs決定.md",
     "02_wiki/summaries/01_AI/01_エージェント設計論/02_Loop実践/03_ループ仕様 論文 コーディングエージェントの実行レイヤ.md",
     "02_wiki/summaries/01_AI/02_Claude Code実践/01_PKMと第二の脳/06_20ドルSecond Brain Claudeでアシスタント置換.md",
-    "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/06_intent-cliでHerdr開発 止まらないオーケストレーション.md",
     "sedR1cQZ4",
     "02_wiki/summaries/01_AI/02_Claude Code実践/02_ワークフローと発注/sedF03EvV",
     "02_wiki/summaries/01_AI/01_エージェント設計論/03_Graph実装/sedj2hbfR",
