@@ -1,13 +1,15 @@
 ---
-title: "Jev Engineering: How to Actually Build Your First AI Agent Brain (from scratch)"
-source: "https://x.com/eng_khairallah1/status/2102767762829447540"
-author:
-  - "[[@eng_khairallah1]]"
+title: 'Jev Engineering: How to Actually Build Your First AI Agent Brain (from scratch)'
+doc_type: clip-inbox
+status: clip-inbox
+source: https://x.com/eng_khairallah1/status/2102767762829447540
+author: '@eng_khairallah1'
 published: 2026-09-18
 created: 2026-09-27
-description: "Open any agent you've built and look at what it spends money on.A frontier model, charged per million tokens, sitting in a loop answering qu..."
+triage_note: '重複候補: GEN-RAW-110 / GEN-JEV-003 と同一URL（https://x.com/eng_khairallah1/status/2102767762829447540）'
+description: Open any agent you've built and look at what it spends money on.A frontier model, charged per million tokens, sitting in a loop answering qu...
 tags:
-  - "clippings"
+- clippings
 ---
 ![画像](https://pbs.twimg.com/media/HS6F-UqXEAAJbzI?format=jpg&name=large)
 

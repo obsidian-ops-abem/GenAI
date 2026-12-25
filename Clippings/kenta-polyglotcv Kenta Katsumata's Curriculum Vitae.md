@@ -1,12 +1,13 @@
 ---
-title: "kenta-polyglot/cv: Kenta Katsumata's Curriculum Vitae"
-source: "https://github.com/kenta-polyglot/cv"
-author:
-published:
+title: 'kenta-polyglot/cv: Kenta Katsumata''s Curriculum Vitae'
+doc_type: clip-inbox
+status: clip-inbox
+source: https://github.com/kenta-polyglot/cv
 created: 2026-12-13
-description: "Kenta Katsumata's Curriculum Vitae. Contribute to kenta-polyglot/cv development by creating an account on GitHub."
+triage_note: '主旨外候補: 個人CV（GitHub履歴書 https://github.com/kenta-polyglot/cv）'
+description: Kenta Katsumata's Curriculum Vitae. Contribute to kenta-polyglot/cv development by creating an account on GitHub.
 tags:
-  - "clippings"
+- clippings
 ---
 ## 業務経歴書
 

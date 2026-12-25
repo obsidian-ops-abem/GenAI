@@ -1,0 +1,121 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Clippings/_archive")'
+
+properties:
+  doc_id:
+    displayName: 図番
+  domain:
+    displayName: 機能
+  secondary_domains:
+    displayName: 副機能
+  doc_type:
+    displayName: 種別
+  status:
+    displayName: 状態
+  unread:
+    displayName: 未読
+  rev:
+    displayName: 版
+  moc:
+    displayName: MOC
+  source_id:
+    displayName: 出典
+  summary_ids:
+    displayName: 要約
+  triage_note:
+    displayName: 要確認メモ
+  created:
+    displayName: 作成日
+  updated:
+    displayName: 更新日
+
+views:
+  - type: table
+    name: 全図番マスタ
+    filters:
+      and:
+        - '!doc_id.isEmpty()'
+        - 'doc_type != "raw-source"'
+    order:
+      - doc_id
+      - file.name
+      - domain
+      - secondary_domains
+      - doc_type
+      - status
+      - unread
+      - rev
+      - moc
+      - source_id
+      - created
+    sort:
+      - property: doc_id
+        direction: ASC
+
+  - type: table
+    name: 機能別一覧
+    filters:
+      and:
+        - '!doc_id.isEmpty()'
+        - 'doc_type != "raw-source"'
+        - 'doc_type != "moc"'
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - doc_id
+      - file.name
+      - secondary_domains
+      - doc_type
+      - status
+      - source_id
+      - created
+    sort:
+      - property: doc_id
+        direction: ASC
+
+  - type: table
+    name: Web Clipper 未整理Inbox・未要約キュー
+    filters:
+      or:
+        - 'status == "clip-inbox"'
+        - 'status == "raw-pending"'
+        - and:
+            - file.inFolder("Clippings")
+            - '!file.inFolder("Clippings/_archive")'
+    order:
+      - status
+      - doc_id
+      - domain
+      - file.name
+      - triage_note
+      - author
+      - source
+      - created
+    sort:
+      - property: created
+        direction: DESC
+
+  - type: table
+    name: 最近更新・プロジェクト
+    filters:
+      or:
+        - 'domain == "PRJ"'
+        - 'doc_type == "project"'
+        - 'doc_type == "supplement"'
+        - 'status == "draft"'
+        - 'unread == true'
+    order:
+      - doc_id
+      - domain
+      - file.name
+      - status
+      - unread
+      - rev
+      - updated
+      - created
+    sort:
+      - property: created
+        direction: DESC
